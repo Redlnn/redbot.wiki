@@ -1,10 +1,8 @@
 <div align="center">
 
-**本文采用 [CC BY-NC-SA 4.0 协议](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh) 进行共享，转载请注明原作者与本文链接！**
+# 本文采用 [CC BY-NC-SA 4.0 协议](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh) 进行共享，转载请注明原作者与本文链接！
 
 </div>
-
-# 如何部署 redbot
 
 ## 1. 环境要求
 
